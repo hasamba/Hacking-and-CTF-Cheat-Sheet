@@ -49,6 +49,7 @@
     ```
 
 - [namechk](https://namechk.com/) / [whatsmyname](https://whatsmyname.app/) / [namecheckup](https://namecheckup.com/) - OSINT use accounts around the web
+- [UserSearch](https://usersearch.com/) - Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
 - [maltego](https://sectools.org/tool/maltego/) - data mining application
 
 - Exploiting Shellshock
